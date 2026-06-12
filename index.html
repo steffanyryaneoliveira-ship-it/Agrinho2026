@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Agro Forte – Futuro Sustentável</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <div class="logo">🌱 Agro Forte</div>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#home">Início</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#calculadora">Calculadora</a></li>
+          <li><a href="#dicas">Dicas</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+      <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#home" onclick="toggleMenu()">Início</a>
+      <a href="#sobre" onclick="toggleMenu()">Sobre</a>
+      <a href="#calculadora" onclick="toggleMenu()">Calculadora</a>
+      <a href="#dicas" onclick="toggleMenu()">Dicas</a>
+      <a href="#contato" onclick="toggleMenu()">Contato</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <span class="hero-badge">🌾 Projeto Escolar 2025</span>
+      <h1>Agro Forte:<br/>Futuro Sustentável</h1>
+      <p>Unindo produtividade agrícola e preservação ambiental para um campo mais inteligente e responsável.</p>
+      <div class="hero-buttons">
+        <a href="#calculadora" class="btn btn-primary">Usar Calculadora</a>
+        <a href="#sobre" class="btn btn-outline">Saiba Mais</a>
+      </div>
+    </div>
+    <div class="hero-image">
+      <div class="hero-card">
+        <div class="stat-grid">
+          <div class="stat-item">
+            <span class="stat-num green">70%</span>
+            <span class="stat-label">Água economizada</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num amber">40%</span>
+            <span class="stat-label">Menos químicos</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num teal">3x</span>
+            <span class="stat-label">Mais produtividade</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num coral">R$+</span>
+            <span class="stat-label">Lucro projetado</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section class="section" id="sobre">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Sobre o Projeto</span>
+        <h2>O que é Agroecologia?</h2>
+        <p>A agroecologia combina ciência, prática e movimentos sociais para construir sistemas alimentares sustentáveis.</p>
+      </div>
+      <div class="cards-grid">
+        <div class="card">
+          <div class="card-icon green-bg">🌿</div>
+          <h3>Solo Saudável</h3>
+          <p>Práticas como compostagem e rotação de culturas preservam os nutrientes naturais do solo, evitando erosão e degradação.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon blue-bg">💧</div>
+          <h3>Uso da Água</h3>
+          <p>Técnicas de irrigação eficiente e captação de chuva reduzem o desperdício em até 70%, preservando mananciais.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon amber-bg">☀️</div>
+          <h3>Energia Renovável</h3>
+          <p>Painéis solares e biogás gerados na própria propriedade reduzem custos e emissões de carbono.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon teal-bg">♻️</div>
+          <h3>Sem Desperdício</h3>
+          <p>Reaproveitamento de resíduos orgânicos e embalagens, transformando lixo em recurso produtivo.</p>
+        </div>
+      </div>
+
+      <!-- Infográfico -->
+      <div class="infografico">
+        <h3>Impacto Ambiental por Prática</h3>
+        <div class="infog-items">
+          <div class="infog-item">
+            <div class="infog-label">Rotação de Culturas</div>
+            <div class="infog-bar-wrap">
+              <div class="infog-bar green-bar" style="width: 85%"></div>
+            </div>
+            <span>85%</span>
+          </div>
+          <div class="infog-item">
+            <div class="infog-label">Irrigação Eficiente</div>
+            <div class="infog-bar-wrap">
+              <div class="infog-bar blue-bar" style="width: 72%"></div>
+            </div>
+            <span>72%</span>
+          </div>
+          <div class="infog-item">
+            <div class="infog-label">Adubação Orgânica</div>
+            <div class="infog-bar-wrap">
+              <div class="infog-bar amber-bar" style="width: 68%"></div>
+            </div>
+            <span>68%</span>
+          </div>
+          <div class="infog-item">
+            <div class="infog-label">Energia Solar</div>
+            <div class="infog-bar-wrap">
+              <div class="infog-bar teal-bar" style="width: 90%"></div>
+            </div>
+            <span>90%</span>
+          </div>
+          <div class="infog-item">
+            <div class="infog-label">Compostagem</div>
+            <div class="infog-bar-wrap">
+              <div class="infog-bar coral-bar" style="width: 60%"></div>
+            </div>
+            <span>60%</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CALCULADORA -->
+  <section class="section section-dark" id="calculadora">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Ferramenta Interativa</span>
+        <h2>Calculadora de Planejamento Agrícola</h2>
+        <p>Preencha os dados da sua propriedade e obtenha estimativas de custo, lucro e sustentabilidade.</p>
+      </div>
+      <div class="calc-layout">
+        <!-- FORMULÁRIO -->
+        <div class="calc-form">
+          <div class="form-section">
+            <h4>📋 Dados do Plantio</h4>
+            <div class="form-group">
+              <label>Cultura</label>
+              <select id="cultura">
+                <option value="soja">Soja</option>
+                <option value="milho">Milho</option>
+                <option value="trigo">Trigo</option>
+                <option value="feijao">Feijão</option>
+                <option value="hortalicas">Hortaliças</option>
+                <option value="cafe">Café</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Área Total (hectares)</label>
+              <input type="number" id="area" placeholder="Ex: 10" min="0" step="0.5"/>
+            </div>
+            <div class="form-group">
+              <label>Sistema de Cultivo</label>
+              <select id="sistema">
+                <option value="sustentavel">Sustentável / Orgânico</option>
+                <option value="convencional">Convencional</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-section">
+            <h4>💰 Custos de Insumos (R$)</h4>
+            <div class="form-group">
+              <label>Sementes</label>
+              <input type="number" id="sementes" placeholder="Ex: 1500" min="0"/>
+            </div>
+            <div class="form-group">
+              <label>Fertilizantes / Adubo</label>
+              <input type="number" id="fertilizante" placeholder="Ex: 2000" min="0"/>
+            </div>
+            <div class="form-group">
+              <label>Defensivos / Controle Natural</label>
+              <input type="number" id="defensivos" placeholder="Ex: 800" min="0"/>
+            </div>
+          </div>
+
+          <div class="form-section">
+            <h4>🔧 Custos Operacionais (R$)</h4>
+            <div class="form-group">
+              <label>Mão de Obra</label>
+              <input type="number" id="maoDeObra" placeholder="Ex: 3000" min="0"/>
+            </div>
+            <div class="form-group">
+              <label>Energia / Combustível</label>
+              <input type="number" id="energia" placeholder="Ex: 1200" min="0"/>
+            </div>
+            <div class="form-group">
+              <label>Transporte</label>
+              <input type="number" id="transporte" placeholder="Ex: 500" min="0"/>
+            </div>
+          </div>
+
+          <div class="form-section">
+            <h4>📈 Produção e Receita</h4>
+            <div class="form-group">
+              <label>Produção Estimada (kg)</label>
+              <input type="number" id="producao" placeholder="Ex: 30000" min="0"/>
+            </div>
+            <div class="form-group">
+              <label>Preço de Venda por kg (R$)</label>
+              <input type="number" id="preco" placeholder="Ex: 1.50" min="0" step="0.01"/>
+            </div>
+          </div>
+
+          <div class="form-section">
+            <h4>🌱 Sustentabilidade</h4>
+            <div class="form-group">
+              <label>Consumo de Água (m³/ha)</label>
+              <input type="number" id="agua" placeholder="Ex: 800" min="0"/>
+            </div>
+            <div class="check-group">
+              <label><input type="checkbox" id="rotacao"/> Rotação de Culturas</label>
+              <label><input type="checkbox" id="aduboOrg"/> Adubo Orgânico (&gt;50%)</label>
+              <label><input type="checkbox" id="energiaRen"/> Energia Renovável</label>
+              <label><input type="checkbox" id="compostagem"/> Compostagem</label>
+              <label><input type="checkbox" id="areaPreserv"/> Área Preservada (&gt;20%)</label>
+            </div>
+          </div>
+
+          <button class="btn btn-primary btn-full" onclick="calcular()">Calcular Resultados ▶</button>
+        </div>
+
+        <!-- RESULTADOS -->
+        <div class="calc-results" id="resultados">
+          <div class="results-placeholder">
+            <span>🌾</span>
+            <p>Preencha o formulário e clique em <strong>Calcular</strong> para ver os resultados.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DICAS -->
+  <section class="section" id="dicas">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Boas Práticas</span>
+        <h2>Dicas Sustentáveis</h2>
+        <p>Pequenas mudanças geram grandes impactos. Veja como tornar sua propriedade mais sustentável.</p>
+      </div>
+      <div class="dicas-grid">
+        <div class="dica-card">
+          <div class="dica-num">01</div>
+          <h4>Rotação de Culturas</h4>
+          <p>Alterar as culturas em cada safra melhora os nutrientes do solo e reduz pragas naturalmente, diminuindo o uso de defensivos.</p>
+        </div>
+        <div class="dica-card">
+          <div class="dica-num">02</div>
+          <h4>Compostagem</h4>
+          <p>Transforme resíduos orgânicos em adubo natural. Reduz custos com fertilizantes e melhora a estrutura do solo.</p>
+        </div>
+        <div class="dica-card">
+          <div class="dica-num">03</div>
+          <h4>Irrigação por Gotejamento</h4>
+          <p>Técnica que entrega água diretamente na raiz, economizando até 70% em comparação à irrigação convencional.</p>
+        </div>
+        <div class="dica-card">
+          <div class="dica-num">04</div>
+          <h4>Energia Solar</h4>
+          <p>Painéis fotovoltaicos nas propriedades rurais podem gerar energia suficiente para bombas d'água, galpões e residência.</p>
+        </div>
+        <div class="dica-card">
+          <div class="dica-num">05</div>
+          <h4>Cortinas de Vento</h4>
+          <p>Plantar árvores nas bordas da propriedade protege as culturas do vento, retém umidade e preserva biodiversidade.</p>
+        </div>
+        <div class="dica-card">
+          <div class="dica-num">06</div>
+          <h4>Bioinsumos</h4>
+          <p>Utilização de microrganismos benéficos para controle de pragas e doenças, substituindo agroquímicos com segurança.</p>
+        </div>
+      </div>
+
+      <!-- Cases de Sucesso -->
+      <div class="cases">
+        <h3>Cases de Sucesso</h3>
+        <div class="cases-grid">
+          <div class="case-card">
+            <div class="case-tag">Minas Gerais</div>
+            <h4>Fazenda Boa Terra</h4>
+            <p>Produtora de café que adotou irrigação inteligente e energia solar, reduzindo custos em 45% e aumentando produtividade em 30%.</p>
+          </div>
+          <div class="case-card">
+            <div class="case-tag">Paraná</div>
+            <h4>Cooperativa Verde</h4>
+            <p>Grupo de agricultores de soja que implementou rotação de culturas e compostagem, eliminando 80% do uso de fertilizantes químicos.</p>
+          </div>
+          <div class="case-card">
+            <div class="case-tag">São Paulo</div>
+            <h4>Sítio Orgânico</h4>
+            <p>Pequeno produtor de hortaliças orgânicas que abastece mercados locais com lucro 60% acima da média convencional.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section class="section section-dark" id="contato">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Fale Conosco</span>
+        <h2>Contato</h2>
+        <p>Tem dúvidas ou sugestões? Envie sua mensagem!</p>
+      </div>
+      <div class="contato-layout">
+        <form class="contato-form" onsubmit="enviarContato(event)">
+          <div class="form-group">
+            <label>Nome completo</label>
+            <input type="text" id="nomeContato" placeholder="Seu nome" required/>
+          </div>
+          <div class="form-group">
+            <label>E-mail</label>
+            <input type="email" id="emailContato" placeholder="seu@email.com" required/>
+          </div>
+          <div class="form-group">
+            <label>Assunto</label>
+            <select id="assunto">
+              <option>Dúvida sobre Sustentabilidade</option>
+              <option>Sugestão de Melhoria</option>
+              <option>Parceria</option>
+              <option>Outro</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Mensagem</label>
+            <textarea id="mensagem" rows="5" placeholder="Escreva sua mensagem aqui..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Enviar Mensagem ✉️</button>
+          <p class="form-feedback" id="feedbackContato"></p>
+        </form>
+        <div class="contato-info">
+          <div class="info-card">
+            <span>📍</span>
+            <div>
+              <strong>Localização</strong>
+              <p>Projeto desenvolvido para feira escolar</p>
+            </div>
+          </div>
+          <div class="info-card">
+            <span>🎓</span>
+            <div>
+              <strong>Objetivo</strong>
+              <p>Conscientizar sobre agricultura sustentável</p>
+            </div>
+          </div>
+          <div class="info-card">
+            <span>🌱</span>
+            <div>
+              <strong>Missão</strong>
+              <p>Unir produtividade e preservação ambiental</p>
+            </div>
+          </div>
+          <blockquote class="quote">
+            "A agricultura sustentável não é o futuro — é a necessidade do presente."
+          </blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">🌱 Agro Forte</div>
+      <p>Projeto Escolar — Futuro Sustentável © 2025</p>
+      <p class="footer-sub">Desenvolvido com HTML, CSS e JavaScript</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
